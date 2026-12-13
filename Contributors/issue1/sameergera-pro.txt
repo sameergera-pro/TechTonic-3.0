@@ -1,0 +1,32 @@
+# Quest 1: The Secret Sauce Behind Subway Surfers
+
+**Game:** Subway Surfers
+
+### 1. Coin Collection
+Collecting coins increases the player's coin count and provides satisfying sound feedback. It makes players feel rewarded and encourages them to collect more coins.
+
+### 2. Jumping and Sliding
+Players can jump over obstacles, slide under barriers and switch between lanes. These actions make the game exciting and test the player's reaction time.
+
+### 3. Hoverboards
+Hoverboards protect players from one collision while active. Their unique designs and visual effects make the gameplay more interesting.
+
+### 4. Power-ups
+Jetpacks, Coin Magnets and Super Sneakers provide temporary special abilities. They make players feel powerful and add variety to the gameplay.
+
+### 5. Scores and Missions
+Players earn higher scores by running longer and completing missions. Beating previous records motivates them to improve and play again.
+
+---
+
+# Quest 2: Who's Behind the Controller?
+
+**Name:** Sameer
+
+**Favourite Games:** Subway Surfers, GTA V and Minecraft.
+
+**Have you made a game before?** I am a beginner in game development and have not built a complete game yet.
+
+**What are you excited to learn?** I want to learn game development, game mechanics, animations, player interactions and sound effects. I am excited to create my own games in the future.
+
+**Fun Fact:** I enjoy programming, exploring new technologies and participating in open-source projects.
